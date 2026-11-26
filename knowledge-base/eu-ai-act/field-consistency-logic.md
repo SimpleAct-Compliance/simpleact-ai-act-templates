@@ -33,14 +33,14 @@ Die fünf hervorgehobenen Zeilen sind die, die in der Praxis mehrfach gepflegt w
 Ein typischer Verlauf, der zu Widersprüchen führt:
 
 1. Das Inventar trägt „Modell: Anbietermodell, Version 4.1".
-2. Die Einstufung wird geschrieben und übernimmt den Wert — abgetippt.
+2. Die Einstufung wird geschrieben und übernimmt den Wert – abgetippt.
 3. Der Anbieter wechselt auf 4.2. Die Entwicklung aktualisiert das Inventar.
 4. Die Einstufung sagt weiterhin 4.1.
 5. Die technische Dokumentation sagt 4.0, weil sie älter ist.
 
 In einer Prüfung ist der Befund nicht „die Version ist falsch", sondern: **Die Organisation kann nicht sagen, welche Version in Betrieb war.** Das ist der schwerere Befund.
 
-Was es verhindert: Die Einstufung enthält keine Versionsangabe, sondern einen Verweis auf den Inventareintrag — und die technische Dokumentation führt die Version in ihrer eigenen Änderungstabelle, weil **dort** die Frage „was lief wann" beantwortet wird.
+Was es verhindert: Die Einstufung enthält keine Versionsangabe, sondern einen Verweis auf den Inventareintrag – und die technische Dokumentation führt die Version in ihrer eigenen Änderungstabelle, weil **dort** die Frage „was lief wann" beantwortet wird.
 
 ## Was in jeder Vorlage verweisen, nicht wiederholen sollte
 
@@ -53,7 +53,7 @@ Was es verhindert: Die Einstufung enthält keine Versionsangabe, sondern einen V
 | DSFA | Datenarten, Zweck, Empfänger | Verarbeitungsverzeichnis |
 | Verarbeitungsverzeichnis | Modell, Anbieter | Inventar, Anbieterregister |
 
-Die vierte Zeile ist besonders wichtig: Eine Vorfallmeldung, die das System neu beschreibt, kostet im Vorfall Zeit, die niemand hat — und sie beschreibt es dann aus der Erinnerung.
+Die vierte Zeile ist besonders wichtig: Eine Vorfallmeldung, die das System neu beschreibt, kostet im Vorfall Zeit, die niemand hat – und sie beschreibt es dann aus der Erinnerung.
 
 ## Namenskonventionen
 
@@ -72,13 +72,13 @@ Besonders die dritte und vierte Zeile: „Risiko" allein ist kein Feldname, weil
 
 ## Die zwei Felder, die nie zusammengelegt werden dürfen
 
-**Rechtliche Klasse** und **interne Risikoeinschätzung**. Ein System kann rechtlich minimal und betrieblich riskant sein — ein Werkzeug, das Angebotstexte erzeugt, berührt keine Pflicht und kostet bei Halluzinationen Geld.
+**Rechtliche Klasse** und **interne Risikoeinschätzung**. Ein System kann rechtlich minimal und betrieblich riskant sein – ein Werkzeug, das Angebotstexte erzeugt, berührt keine Pflicht und kostet bei Halluzinationen Geld.
 
 In einer Spalte vermengt, entsteht eines von zwei Ergebnissen: Überregulierung, weil das betriebliche Risiko rechtliche Pflichten auslöst, die nicht bestehen; oder eine Lücke, weil ein rechtlich riskantes System als betrieblich unkritisch durchgeht.
 
 ## Wie man Widersprüche findet
 
-Vier Abfragen, die sich in jeder Umgebung durchführen lassen — auch in Tabellen:
+Vier Abfragen, die sich in jeder Umgebung durchführen lassen – auch in Tabellen:
 
 | Prüfung | Findet |
 |---|---|

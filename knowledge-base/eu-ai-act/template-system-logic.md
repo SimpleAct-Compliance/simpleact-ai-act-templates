@@ -35,7 +35,7 @@ Die Positionen 2 bis 4 stehen bewusst vor der Einstufung: Sie brauchen keine Kla
 | eine KI-Richtlinie | regelt einen unbekannten Bestand; kommt nach dem Register, nicht davor |
 | Beispieltexte für Dokumentationsabschnitte | werden abgeschrieben, und abgeschriebene Abschnitte fallen als Füllsätze auf |
 | ein Reifegradmodell | misst, wie viel erfasst ist, nicht wie richtig es ist |
-| Vorlagen für die Konformitätsbewertung | das Verfahren richtet sich nach Art. 43: bei Anhang III Nr. 2–8 interne Kontrolle nach Anhang VI, bei Nr. 1 ggf. eine benannte Stelle nach Anhang VII — in beiden Fällen kein Vorlagenthema |
+| Vorlagen für die Konformitätsbewertung | das Verfahren richtet sich nach Art. 43: bei Anhang III Nr. 2–8 interne Kontrolle nach Anhang VI, bei Nr. 1 ggf. eine benannte Stelle nach Anhang VII – in beiden Fällen kein Vorlagenthema |
 | eine Mustererklärung „AI-Act-konform" | Konformität bezieht sich auf ein System in einer Verwendung, nicht auf ein Unternehmen |
 
 Die zweite Zeile ist eine Entscheidung, über die man streiten kann. Der Grund: Ein ausformulierter Beispielabschnitt wird übernommen, und in einer Prüfung erkennt man übernommene Abschnitte daran, dass sie nichts über das konkrete System sagen. Die Vorlagen hier sagen deshalb, **was** gefragt ist und **wer** es liefert.
@@ -54,7 +54,7 @@ Die erste Zeile ist die wichtigste Zahl des ganzen Repositories. Ein Aufnahmefor
 
 ## Zwei Regeln für jedes Feld
 
-**Jedes Feld hat eine Begründung, wofür es gebraucht wird.** Steht sie nicht in der Felderklärung, kann sie auch nicht genannt werden, wenn jemand fragt — und dann wird das Feld nicht gepflegt. Ein Register mit vierzig Feldern, von denen zwölf gefüllt sind, ist schlechter als eines mit achtzehn, die stimmen.
+**Jedes Feld hat eine Begründung, wofür es gebraucht wird.** Steht sie nicht in der Felderklärung, kann sie auch nicht genannt werden, wenn jemand fragt – und dann wird das Feld nicht gepflegt. Ein Register mit vierzig Feldern, von denen zwölf gefüllt sind, ist schlechter als eines mit achtzehn, die stimmen.
 
 **„Nicht bewertet" ist zulässig, mit Person und Termin.** Das ist kein Schlupfloch, sondern die Voraussetzung dafür, dass eine Erstaufnahme überhaupt abgeschlossen werden kann. Ein offener Punkt mit Namen ist in einer Prüfung besser als eine geratene Angabe, weil eine falsche Angabe die anderen in Zweifel zieht.
 
@@ -68,13 +68,13 @@ Die erste Zeile ist die wichtigste Zahl des ganzen Repositories. Ein Aufnahmefor
 | erstellt durch | |
 | geprüft durch, **nicht die erstellende Person** | sonst ist die Prüfung formal |
 
-Die letzte Zeile ist der häufigste Mangel. In kleinen Organisationen ist die Trennung nicht immer möglich — dann gilt die abgeschwächte Form **ausdrücklich dokumentiert**, nicht die behauptete Trennung.
+Die letzte Zeile ist der häufigste Mangel. In kleinen Organisationen ist die Trennung nicht immer möglich – dann gilt die abgeschwächte Form **ausdrücklich dokumentiert**, nicht die behauptete Trennung.
 
 ## Format
 
 Markdown. Nicht aus Vorliebe, sondern weil bei Compliance-Unterlagen die **Änderungsgeschichte** der eigentliche Nachweis ist: Die Reihe der Fassungen belegt, dass fortlaufend gearbeitet wurde, und ein Diff zeigt, was sich geändert hat.
 
-Wer die Vorlagen in Word oder einem Wiki führt, verliert genau das. Eine Fachanwendung löst es besser, weil sie zusätzlich Freigabezustände und Verknüpfungen führt — Markdown ist der Weg dorthin, nicht der Gegenentwurf.
+Wer die Vorlagen in Word oder einem Wiki führt, verliert genau das. Eine Fachanwendung löst es besser, weil sie zusätzlich Freigabezustände und Verknüpfungen führt – Markdown ist der Weg dorthin, nicht der Gegenentwurf.
 
 ## Weiter
 

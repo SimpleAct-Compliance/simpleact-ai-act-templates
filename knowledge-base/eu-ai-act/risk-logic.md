@@ -1,6 +1,6 @@
 # Klassen und Vorlagen
 
-Welche Vorlage je Klasse nötig ist — und welche Vorlage die Klasse überhaupt feststellt.
+Welche Vorlage je Klasse nötig ist – und welche Vorlage die Klasse überhaupt feststellt.
 
 ## Die Klasse stellt der Einstufungsbogen fest
 
@@ -14,7 +14,7 @@ Nicht eine Prüfliste, nicht die Dokumentation. Der Einstufungsbogen liegt in de
   5 Transparenz?      Art. 50   <- unabhängig von 4
 ```
 
-**Für das Vorlagensystem folgt daraus eine Besonderheit:** Die Prüfung nach Art. 5 steht so früh, dass sie eine **eigene Vorlage** verdient — die [Praktikenprüfung](../../templates/core-template-bundle.md). Sie braucht keine Klasse, ist seit 2.2.2025 anwendbar, und ein Treffer macht alle weiteren Vorlagen gegenstandslos.
+**Für das Vorlagensystem folgt daraus eine Besonderheit:** Die Prüfung nach Art. 5 steht so früh, dass sie eine **eigene Vorlage** verdient – die [Praktikenprüfung](../../templates/core-template-bundle.md). Sie braucht keine Klasse, ist seit 2.2.2025 anwendbar, und ein Treffer macht alle weiteren Vorlagen gegenstandslos.
 
 ## Welche Vorlagen je Klasse
 
@@ -26,11 +26,11 @@ Nicht eine Prüfliste, nicht die Dokumentation. Der Einstufungsbogen liegt in de
 | **Transparenzpflicht** | alles aus minimal, plus Kennzeichnungsnachweis |
 | **Minimal** | Inventareintrag, Praktikenprüfung, Schulungsnachweis, Einstufungsbogen, Wiedervorlage |
 
-Die erste Zeile wird übersehen. Ein Werkzeug abzuschalten ist die richtige Reaktion auf einen Art.-5-Treffer — und ohne Dokumentation ist später nicht erkennbar, dass eine Prüfung stattgefunden und zu einer Entscheidung geführt hat.
+Die erste Zeile wird übersehen. Ein Werkzeug abzuschalten ist die richtige Reaktion auf einen Art.-5-Treffer – und ohne Dokumentation ist später nicht erkennbar, dass eine Prüfung stattgefunden und zu einer Entscheidung geführt hat.
 
 ## Art. 50 ist keine Klasse, sondern eine Zusatzebene
 
-Deshalb steht der Kennzeichnungsnachweis in jeder Zeile der Tabelle, in der er greift — auch bei Hochrisiko. Ein Hochrisikosystem mit Chatfunktion braucht Anhang IV **und** den Kennzeichnungsnachweis.
+Deshalb steht der Kennzeichnungsnachweis in jeder Zeile der Tabelle, in der er greift – auch bei Hochrisiko. Ein Hochrisikosystem mit Chatfunktion braucht Anhang IV **und** den Kennzeichnungsnachweis.
 
 Für die Vorlagenarbeit ist das wichtig, weil Vorlagensammlungen Art. 50 häufig als unterste Stufe behandeln und damit nur Systemen mit minimalem Risiko zuordnen.
 
@@ -68,7 +68,7 @@ Diese fünf werden gebraucht, bevor die Klasse feststeht. Das ist der Grund für
 
 Pflichten für Modelle mit allgemeinem Verwendungszweck treffen den **Modellanbieter**. Für Betreiber folgt daraus keine eigene Vorlage, sondern ein Abschnitt im **Anbieterfragebogen**: Welche GPAI-Dokumentation stellt er bereit, und wo steht das?
 
-Ein Nein gehört als Befund gegen den Anbieter dokumentiert — mit Datum der Anfrage.
+Ein Nein gehört als Befund gegen den Anbieter dokumentiert – mit Datum der Anfrage.
 
 ## Weiter
 

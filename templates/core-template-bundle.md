@@ -1,6 +1,6 @@
 # Kernbündel
 
-Vier Vorlagen, die in keiner anderen Sammlung dieses Netzes liegen — drei davon für Pflichten, die **heute** anwendbar sind.
+Vier Vorlagen, die in keiner anderen Sammlung dieses Netzes liegen – drei davon für Pflichten, die **heute** anwendbar sind.
 
 ---
 
@@ -20,12 +20,12 @@ Anwendbar seit **2.2.2025**, Nr. 9 und 10 ab **2.12.2026**. Einmal je Einsatzzwe
 | 6 | **Emotionserkennung am Arbeitsplatz oder in Bildungseinrichtungen** | | |
 | 7 | biometrische Kategorisierung zur Ableitung sensibler Merkmale | | |
 | 8 | biometrische Echtzeit-Fernidentifizierung im öffentlichen Raum zu Strafverfolgungszwecken | | |
-| 9 | **intime Darstellungen identifizierbarer Personen ohne Einwilligung** erzeugen oder manipulieren — ab 2.12.2026 | | |
-| 10 | **Darstellungen sexuellen Kindesmissbrauchs** erzeugen oder manipulieren — ab 2.12.2026 | | |
+| 9 | **intime Darstellungen identifizierbarer Personen ohne Einwilligung** erzeugen oder manipulieren – ab 2.12.2026 | | |
+| 10 | **Darstellungen sexuellen Kindesmissbrauchs** erzeugen oder manipulieren – ab 2.12.2026 | | |
 
-**Zu Nr. 9 und 10:** vom Digital Omnibus ergänzt (Art. 5 Abs. 1 Buchst. ba und bb), anwendbar **ab dem 2.12.2026** — mit eigenem Anwendungsdatum, nicht seit Inkrafttreten. Für Anbieter greift das Verbot auch, wenn ein solches Ergebnis vernünftigerweise vorhersehbar und reproduzierbar ist und keine Schutzmaßnahmen dagegen eingebaut sind. Betrifft jedes Produkt mit Bildgenerierung.
+**Zu Nr. 9 und 10:** vom Digital Omnibus ergänzt (Art. 5 Abs. 1 Buchst. ba und bb), anwendbar **ab dem 2.12.2026** – mit eigenem Anwendungsdatum, nicht seit Inkrafttreten. Für Anbieter greift das Verbot auch, wenn ein solches Ergebnis vernünftigerweise vorhersehbar und reproduzierbar ist und keine Schutzmaßnahmen dagegen eingebaut sind. Betrifft jedes Produkt mit Bildgenerierung.
 
-**Zu Nr. 6 besonders prüfen:** Funktionen, die Gespräche nach Stimmung auswerten — in Analysewerkzeugen für Vertrieb, Personal und Schulung verbreitet. Die Unterscheidung: Analyse von **Kundentexten** ist nicht von diesem Verbot erfasst; Bewertung von **Beschäftigten** oder Lernenden schon.
+**Zu Nr. 6 besonders prüfen:** Funktionen, die Gespräche nach Stimmung auswerten – in Analysewerkzeugen für Vertrieb, Personal und Schulung verbreitet. Die Unterscheidung: Analyse von **Kundentexten** ist nicht von diesem Verbot erfasst; Bewertung von **Beschäftigten** oder Lernenden schon.
 
 **Zu Nr. 5 besonders prüfen:** Werkzeuge zur Personensuche, Identitätsprüfung oder Anreicherung von Kontaktdaten.
 
@@ -50,7 +50,7 @@ Eine Teilnahmeliste ohne Inhaltsangabe belegt Anwesenheit, nicht Kompetenz. Was 
 
 - [ ] wie **dieses** Modell typischerweise irrt, mit Beispielen aus dem eigenen Haus
 - [ ] woran eine falsche Ausgabe erkennbar ist
-- [ ] was man damit tun darf: übergehen, korrigieren, eskalieren — und an wen
+- [ ] was man damit tun darf: übergehen, korrigieren, eskalieren – und an wen
 - [ ] was nicht hineingegeben werden darf
 - [ ] wohin eine Fehlfunktion gemeldet wird
 
@@ -68,13 +68,13 @@ Weitere Inhalte: ___
 |---|---|
 | Wer bedient dieses System? (aus dem Inventar) | |
 | Davon geschult | |
-| Noch offen — mit Termin | |
+| Noch offen – mit Termin | |
 | Wiederholung geplant für | |
 | Bei Modellwechsel: Schulung geprüft? | |
 
 Die letzte Zeile wird übersehen: Eine Schulung, die erklärt, wie das alte Modell irrt, passt nach einem Modellwechsel nicht mehr.
 
-**Art. 4 schreibt die Form nicht vor.** Seit der Neufassung zum 27.7.2026 sind **Maßnahmen zur Förderung** der KI-Kompetenz verlangt, nicht ein sichergestelltes Niveau je Person. Eine Schulung mit Teilnahmeliste und Inhaltsangabe ist der Nachweis, der sich vorlegen lässt — und eine allgemeine KI-Schulung belegt nichts über das eingesetzte System.
+**Art. 4 schreibt die Form nicht vor.** Seit der Neufassung zum 27.7.2026 sind **Maßnahmen zur Förderung** der KI-Kompetenz verlangt, nicht ein sichergestelltes Niveau je Person. Eine Schulung mit Teilnahmeliste und Inhaltsangabe ist der Nachweis, der sich vorlegen lässt – und eine allgemeine KI-Schulung belegt nichts über das eingesetzte System.
 
 ---
 
@@ -114,7 +114,7 @@ Die Mobilansicht ist der häufigste Einzelfehler: Eine überarbeitete Oberfläch
 | Fundort | |
 | Erstellt durch | |
 
-Ohne Produktversion belegt eine Bildschirmaufnahme, dass es einmal so aussah — nicht, dass es im geprüften Stand so ist.
+Ohne Produktversion belegt eine Bildschirmaufnahme, dass es einmal so aussah – nicht, dass es im geprüften Stand so ist.
 
 ### Fortschreibung
 

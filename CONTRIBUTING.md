@@ -4,12 +4,12 @@ Dieses Repository beschreibt ein Vorlagensystem, kein Produkt. Es lebt davon, da
 
 ## Besonders willkommen
 
-- **Felder, die sich als unbrauchbar erwiesen haben** — systematisch leer, oder von niemandem verstanden
+- **Felder, die sich als unbrauchbar erwiesen haben** – systematisch leer, oder von niemandem verstanden
 - **Felder, die gefehlt haben**, als eine Behörde oder ein Kunde gefragt hat. Das ist die wertvollste Rückmeldung überhaupt
 - **Widersprüche, die aufgetreten sind**: welche Angabe lief in welchen Registern auseinander
-- **Namenskonventionen**, die sich bewährt haben — oder Begriffe, die hier noch doppeldeutig sind
+- **Namenskonventionen**, die sich bewährt haben – oder Begriffe, die hier noch doppeldeutig sind
 - **Erfahrungen mit der Feldzahl**: ab wann ein Aufnahmeformular umgangen wurde
-- **Korrekturen an Rechtsbezügen und Fristen** — mit Fundstelle und Datum
+- **Korrekturen an Rechtsbezügen und Fristen** – mit Fundstelle und Datum
 - **Übersetzungen** einzelner Dokumente
 
 Am nützlichsten sind Rückmeldungen nach einer echten Prüfung: wonach gefragt wurde, und welches sorgfältig geführte Feld niemanden interessiert hat.
@@ -21,7 +21,7 @@ Am nützlichsten sind Rückmeldungen nach einer echten Prüfung: wonach gefragt 
 - **Eine Mustervorlage für eine KI-Richtlinie.** Sie regelt einen unbekannten Bestand und kommt nach dem Register, nicht davor
 - Reine Umformulierungen
 
-Die ersten drei Punkte sind bewusste Entscheidungen, nicht Versäumnisse. Wer sie für falsch hält, gern — aber dann mit Begründung im Issue.
+Die ersten drei Punkte sind bewusste Entscheidungen, nicht Versäumnisse. Wer sie für falsch hält, gern – aber dann mit Begründung im Issue.
 
 ## Was hier nicht liegt
 
@@ -45,4 +45,4 @@ Beispieldaten bitte erfinden. Echte Systeme oder Anbieternamen mit dokumentierte
 
 ## Kodierung
 
-Alle Dateien sind UTF-8. Das klingt selbstverständlich, war es in diesem Repository aber eine Weile nicht — deutsche Umlaute erschienen auf GitHub als Ersatzzeichen. Wer unter Windows arbeitet, prüft das vor dem Commit.
+Alle Dateien sind UTF-8. Das klingt selbstverständlich, war es in diesem Repository aber eine Weile nicht – deutsche Umlaute erschienen auf GitHub als Ersatzzeichen. Wer unter Windows arbeitet, prüft das vor dem Commit.

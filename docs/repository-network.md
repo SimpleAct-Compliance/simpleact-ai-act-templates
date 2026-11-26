@@ -30,10 +30,10 @@ Dieses Repository ist die **Klammer um die Vorlagen**. Es hält kein Thema, sond
 
 | Vorlage | Pflicht | Warum sonst nirgends |
 |---|---|---|
-| **Praktikenprüfung** | Art. 5, seit 2.2.2025 | braucht keine Klasse und gehört zu keinem Schritt — sie kommt vor allen |
+| **Praktikenprüfung** | Art. 5, seit 2.2.2025 | braucht keine Klasse und gehört zu keinem Schritt – sie kommt vor allen |
 | **Schulungsnachweis** | Art. 4, seit 2.2.2025 | klassenunabhängig |
 | **Kennzeichnungsnachweis** | Art. 50, seit 2.8.2026 | gilt zusätzlich zu jeder Klasse |
-| **Nachweisregister** | — | verbindet alle Pflichten, gehört deshalb keinem Schritt |
+| **Nachweisregister** | – | verbindet alle Pflichten, gehört deshalb keinem Schritt |
 
 Die ersten drei sind die Pflichten mit Frist in der Vergangenheit. Dass sie in keiner schrittbezogenen Sammlung lagen, war die Lücke, die dieses Repository schließt.
 
@@ -57,8 +57,8 @@ Für die Feldkonsistenz ist diese Seite besonders wichtig: Datenarten, Zweck, Em
 
 ## Anbindung
 
-[Integrationen](https://github.com/SimpleAct-Compliance/simpleact-integrations-apis) — Register, die sich aus vorhandenen Systemen füllen. Für das Vorlagensystem die wirksamste Maßnahme überhaupt: Jede Angabe, die automatisch entsteht, kann nicht abgetippt werden.
+[Integrationen](https://github.com/SimpleAct-Compliance/simpleact-integrations-apis) – Register, die sich aus vorhandenen Systemen füllen. Für das Vorlagensystem die wirksamste Maßnahme überhaupt: Jede Angabe, die automatisch entsteht, kann nicht abgetippt werden.
 
 ## Tarifgenaue Anbieterangaben
 
-Für die Felder zu Trainingsnutzung, Verarbeitungsort und Unterauftragsverarbeitern: ein öffentliches Register mit tarifgenauen Angaben, jede mit Quelle und Prüfdatum — **[actcomp.de](https://actcomp.de)**
+Für die Felder zu Trainingsnutzung, Verarbeitungsort und Unterauftragsverarbeitern: ein öffentliches Register mit tarifgenauen Angaben, jede mit Quelle und Prüfdatum – **[actcomp.de](https://actcomp.de)**

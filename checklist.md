@@ -1,6 +1,6 @@
 # Prüfliste: taugt das Vorlagensystem
 
-Nicht die Prüfung eines KI-Systems — die liegt in der [Prüfliste AI Act](https://github.com/SimpleAct-Compliance/simpleact-ai-act-checklist). Diese hier prüft die **Vorlagen selbst**.
+Nicht die Prüfung eines KI-Systems – die liegt in der [Prüfliste AI Act](https://github.com/SimpleAct-Compliance/simpleact-ai-act-checklist). Diese hier prüft die **Vorlagen selbst**.
 
 Ein Nein ist ein Befund. Es gehört mit Person und Termin in die Tabelle am Ende.
 
@@ -20,7 +20,7 @@ Die vorletzte Zeile ist nicht Vorlauf ohne Not: Vier Abschnitte von Anhang IV en
 - [ ] Es gibt ein **Feldverzeichnis**: je Angabe eine Quelle und ein Pflegender
 - [ ] Die fünf mehrfach gepflegten Angaben sind geprüft: Einsatzzweck, Modell und Version, rechtliche Klasse, Betroffenenkreis, Verantwortlicher
 - [ ] Andere Vorlagen **verweisen** auf diese Angaben statt sie abzutippen
-- [ ] **Namenskonventionen** sind festgelegt — keine Felder, die nur „Zweck" oder „Risiko" heißen
+- [ ] **Namenskonventionen** sind festgelegt – keine Felder, die nur „Zweck" oder „Risiko" heißen
 - [ ] **Rechtliche Klasse** und **interne Risikoeinschätzung** sind getrennte Felder
 - [ ] **Zweckbestimmung** (Anbieter) und **Einsatzzweck** (eigener) sind getrennte Felder
 
@@ -66,7 +66,7 @@ Die letzten beiden Zeilen sind die häufigsten Entwurfsfehler. Beide erzeugen Wi
 - [ ] Fristen und Anwendungsdaten werden halbjährlich geprüft
 - [ ] Anhang I und Anhang III werden halbjährlich auf Änderungen geprüft
 - [ ] Leitlinien und harmonisierte Normen sind abonniert, **an eine Stelle, die sie liest**
-- [ ] Nach einer Prüfung wird aufgeschrieben, **was gefragt wurde** — und daraus folgen Feldänderungen
+- [ ] Nach einer Prüfung wird aufgeschrieben, **was gefragt wurde** – und daraus folgen Feldänderungen
 - [ ] Bei einer Vorlagenänderung: Version hoch, bestehende Einträge nicht rückwirkend ändern, neues Feld als „nicht bewertet" markieren
 
 Die vorletzte Zeile ist die wertvollste Quelle für Vorlagenarbeit und wird fast nie genutzt.
@@ -79,10 +79,10 @@ Die vorletzte Zeile ist die wertvollste Quelle für Vorlagenarbeit und wird fast
 
 ## Widerspruchsprüfung
 
-- [ ] Einstufungen, die eine andere Modellversion nennen als das Inventar — gesucht
-- [ ] Einstufungen ohne Verweis auf einen Inventareintrag — gesucht
-- [ ] **Inventareinträge ohne Einstufung und ohne „nicht bewertet"** — gesucht
-- [ ] Nachweise, deren Version nicht in der Änderungstabelle vorkommt — gesucht
+- [ ] Einstufungen, die eine andere Modellversion nennen als das Inventar – gesucht
+- [ ] Einstufungen ohne Verweis auf einen Inventareintrag – gesucht
+- [ ] **Inventareinträge ohne Einstufung und ohne „nicht bewertet"** – gesucht
+- [ ] Nachweise, deren Version nicht in der Änderungstabelle vorkommt – gesucht
 
 Die dritte ist die schnellste und wichtigste: Sie beantwortet, wie groß die offene Menge wirklich ist.
 

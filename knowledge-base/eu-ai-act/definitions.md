@@ -14,7 +14,7 @@ Kein Begriff der Verordnung, sondern die Arbeitseinheit dieses Systems: **was ei
 
 **Die Probe:** ein Satz mit einem Verb. „Sprachmodell" ist keiner. „Fasst eingehende Supportanfragen zusammen und schlägt eine Kategorie vor" ist einer.
 
-Wenn Ihnen zwei Sätze einfallen, sind es zwei Einträge — und damit zwei Einstufungen.
+Wenn Ihnen zwei Sätze einfallen, sind es zwei Einträge – und damit zwei Einstufungen.
 
 ## Zweckbestimmung (Art. 3 Nr. 12)
 
@@ -22,13 +22,13 @@ Wenn Ihnen zwei Sätze einfallen, sind es zwei Einträge — und damit zwei Eins
 
 Die Verwendung, für die ein System **vom Anbieter** vorgesehen ist.
 
-**Nicht dasselbe wie der Einsatzzweck.** Beide gehören getrennt erfasst: Weichen sie voneinander ab, ist das der Hinweis auf einen möglichen Rollenwechsel nach Art. 25. Das ist einer der häufigsten Fehler im Vorlagenbau — ein Feld „Zweck" für beides.
+**Nicht dasselbe wie der Einsatzzweck.** Beide gehören getrennt erfasst: Weichen sie voneinander ab, ist das der Hinweis auf einen möglichen Rollenwechsel nach Art. 25. Das ist einer der häufigsten Fehler im Vorlagenbau – ein Feld „Zweck" für beides.
 
 ## Rechtliche Klasse
 
 **Quelle:** Einstufungsbogen. **Verwendet in:** Prüflisten, Pflichtenzuweisung, Dokumentation.
 
-Verboten, Hochrisiko, Transparenzpflicht oder minimal — mit **Artikel- oder Anhangbezug samt Nummer**. Ohne Bezug ist die Angabe nicht nachprüfbar.
+Verboten, Hochrisiko, Transparenzpflicht oder minimal – mit **Artikel- oder Anhangbezug samt Nummer**. Ohne Bezug ist die Angabe nicht nachprüfbar.
 
 ## Interne Risikoeinschätzung
 
@@ -42,7 +42,7 @@ Das ist die wichtigste Trennung im ganzen Feldverzeichnis. Siehe [Feldkonsistenz
 
 **Quelle:** Inventareintrag. **Verwendet in:** Einstufung, DSFA, Art.-27-Prüfung, Vorfallmeldung.
 
-Wen die Ausgabe trifft — **nicht**, wer das System bedient. Das ist die häufigste Verwechslung in Inventarvorlagen: Bei einem Bewerbungswerkzeug sind die Betroffenen die Bewerbenden, nicht die Personalabteilung.
+Wen die Ausgabe trifft – **nicht**, wer das System bedient. Das ist die häufigste Verwechslung in Inventarvorlagen: Bei einem Bewerbungswerkzeug sind die Betroffenen die Bewerbenden, nicht die Personalabteilung.
 
 ## Menschliche Aufsicht (Art. 14)
 
@@ -75,13 +75,13 @@ Der Bezug zur Pflicht wird unterschätzt: Ein Ordner mit vierzig Dateien, von de
 
 ## Nicht bewertet
 
-Kein Rechtsbegriff, sondern ein **zulässiger Feldwert** in allen Vorlagen dieses Netzes — mit Person und Termin.
+Kein Rechtsbegriff, sondern ein **zulässiger Feldwert** in allen Vorlagen dieses Netzes – mit Person und Termin.
 
 Er macht die Erstaufnahme überhaupt abschließbar und ist in einer Prüfung besser als eine geratene Angabe: Eine falsche Angabe zieht die anderen in Zweifel.
 
 ## Nicht anwendbar
 
-Ebenfalls zulässig, aber **mit Begründung**. Ohne Begründung ist es der bequemste Weg, einen Punkt loszuwerden, und fällt auf — besonders, wenn mehrere Punkte in Folge so markiert sind.
+Ebenfalls zulässig, aber **mit Begründung**. Ohne Begründung ist es der bequemste Weg, einen Punkt loszuwerden, und fällt auf – besonders, wenn mehrere Punkte in Folge so markiert sind.
 
 ---
 

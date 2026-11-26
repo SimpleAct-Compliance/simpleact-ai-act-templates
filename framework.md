@@ -16,7 +16,7 @@ Vier Register, die dieselbe Angabe führen, sind nach einem halben Jahr vier Reg
 | Betroffenenkreis | Inventar | Einstufung, DSFA, Vorfall |
 | Verantwortlicher | Inventar | allen |
 
-Wer diese fünf durchhält, hat das meiste gewonnen. Wer sie abtippt, kann in einer Prüfung kein Register belegen, weil sie sich widersprechen — und der Befund lautet dann nicht „eine Angabe ist falsch", sondern: Die Organisation kann nicht sagen, welcher Stand in Betrieb war.
+Wer diese fünf durchhält, hat das meiste gewonnen. Wer sie abtippt, kann in einer Prüfung kein Register belegen, weil sie sich widersprechen – und der Befund lautet dann nicht „eine Angabe ist falsch", sondern: Die Organisation kann nicht sagen, welcher Stand in Betrieb war.
 
 ## Die Aufbaureihenfolge
 
@@ -35,13 +35,13 @@ Die Positionen 2 bis 4 stehen bewusst vor der Einstufung: Sie brauchen keine Kla
 
 ## Die wichtigste Zahl
 
-**Acht Felder** im Aufnahmeformular für den Fachbereich. Ein Formular mit vierzig Feldern wird umgangen — und dann entsteht genau das, was das Register verhindern soll. Alles darüber hinaus wird nachträglich ergänzt, von Leuten, die es beschaffen können.
+**Acht Felder** im Aufnahmeformular für den Fachbereich. Ein Formular mit vierzig Feldern wird umgangen – und dann entsteht genau das, was das Register verhindern soll. Alles darüber hinaus wird nachträglich ergänzt, von Leuten, die es beschaffen können.
 
 ## Zwei Regeln für jedes Feld
 
 **Jedes Feld hat eine Begründung, wofür es gebraucht wird.** Steht sie nicht in der Felderklärung, wird das Feld nicht gepflegt. Ein Register mit vierzig Feldern, von denen zwölf gefüllt sind, ist schlechter als eines mit achtzehn, die stimmen.
 
-**„Nicht bewertet" ist zulässig, mit Person und Termin.** Nicht als Schlupfloch, sondern damit eine Erstaufnahme abschließbar ist. Ein offener Punkt mit Namen ist besser als eine geratene Angabe — eine falsche Angabe zieht die anderen in Zweifel.
+**„Nicht bewertet" ist zulässig, mit Person und Termin.** Nicht als Schlupfloch, sondern damit eine Erstaufnahme abschließbar ist. Ein offener Punkt mit Namen ist besser als eine geratene Angabe – eine falsche Angabe zieht die anderen in Zweifel.
 
 ## Die Trennung, die nie aufgehoben wird
 
@@ -55,7 +55,7 @@ Die Positionen 2 bis 4 stehen bewusst vor der Einstufung: Sie brauchen keine Kla
 | Schulungsnachweis | Art. 4 | 2.2.2025 |
 | Kennzeichnungsnachweis | Art. 50 | 2.8.2026 |
 
-Alle drei liegen im [Kernbündel](./templates/core-template-bundle.md) und fehlen in den meisten Ablagen — weil die Aufmerksamkeit bei Anhang IV liegt, das erst ab 2.12.2027 gilt.
+Alle drei liegen im [Kernbündel](./templates/core-template-bundle.md) und fehlen in den meisten Ablagen – weil die Aufmerksamkeit bei Anhang IV liegt, das erst ab 2.12.2027 gilt.
 
 ## Weiter
 

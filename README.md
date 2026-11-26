@@ -1,6 +1,6 @@
 # Vorlagen für den EU AI Act
 
-**Das Problem ist nicht, dass Vorlagen fehlen. Es ist, dass dieselbe Angabe in vier Vorlagen anders heißt.** Dann steht die Modellversion im Inventar, in der Einstufung und in der Dokumentation — dreimal gepflegt, nach einem halben Jahr dreimal verschieden.
+**Das Problem ist nicht, dass Vorlagen fehlen. Es ist, dass dieselbe Angabe in vier Vorlagen anders heißt.** Dann steht die Modellversion im Inventar, in der Einstufung und in der Dokumentation – dreimal gepflegt, nach einem halben Jahr dreimal verschieden.
 
 Dieses Repository behandelt die Vorlagen als **System**: welche Felder es überhaupt gibt, wo sie herkommen, und welche Vorlage sie weiterverwendet statt neu abzufragen.
 
@@ -41,7 +41,7 @@ Ausführlich: [Feldkonsistenz](./knowledge-base/eu-ai-act/field-consistency-logi
 | Vorfälle | Meldevorlagen | [Vorfallmanagement](https://github.com/SimpleAct-Compliance/simpleact-incident-management) |
 | Marktbeobachtung | Art.-72-Bericht | [Governance-Rahmenwerk](https://github.com/SimpleAct-Compliance/simpleact-ai-governance-framework) |
 
-Die drei mit **hier** markierten Zeilen sind die, die bisher in keiner Sammlung standen — obwohl alle drei **heute** fällig sind. Sie liegen im [Kernbündel](./templates/core-template-bundle.md).
+Die drei mit **hier** markierten Zeilen sind die, die bisher in keiner Sammlung standen – obwohl alle drei **heute** fällig sind. Sie liegen im [Kernbündel](./templates/core-template-bundle.md).
 
 Vollständige Zuordnung: [Vorlagenkarte](./templates/template-map.md)
 
@@ -53,7 +53,7 @@ Vollständige Zuordnung: [Vorlagenkarte](./templates/template-map.md)
 | **Schulungsnachweis** | Art. 4 KI-Kompetenz | 2.2.2025 |
 | **Kennzeichnungsnachweis** | Art. 50 Transparenz | 2.8.2026 |
 
-Alle drei sind kurz. Alle drei brauchen keine Risikoklasse. Und alle drei fehlen in den meisten Ablagen, weil die Aufmerksamkeit bei Anhang III liegt — das erst ab **2.12.2027** gilt.
+Alle drei sind kurz. Alle drei brauchen keine Risikoklasse. Und alle drei fehlen in den meisten Ablagen, weil die Aufmerksamkeit bei Anhang III liegt – das erst ab **2.12.2027** gilt.
 
 ## Was eine Vorlage brauchbar macht
 
@@ -95,4 +95,4 @@ Maschinenlesbar: [framework/simpleact-framework.json](./framework/simpleact-fram
 
 ## Stand und Lizenz
 
-Zuletzt aktualisiert: 2026-10-03 · MIT — frei nutzbar, auch kommerziell. Keine Rechtsberatung.
+Zuletzt aktualisiert: 2026-11-26 · MIT – frei nutzbar, auch kommerziell. Keine Rechtsberatung.

@@ -1,6 +1,6 @@
 # Welche Vorlage für welche Rolle
 
-Die Rolle bestimmt, welche Vorlagen überhaupt gebraucht werden. Wer sie falsch bestimmt, füllt Vorlagen, die er nicht schuldet — oder lässt die weg, die er schuldet.
+Die Rolle bestimmt, welche Vorlagen überhaupt gebraucht werden. Wer sie falsch bestimmt, füllt Vorlagen, die er nicht schuldet – oder lässt die weg, die er schuldet.
 
 ## Die beiden Pflichtenkataloge als Vorlagenliste
 
@@ -13,17 +13,17 @@ Die Rolle bestimmt, welche Vorlagen überhaupt gebraucht werden. Wer sie falsch 
 | Einstufungsbogen | ja | ja |
 | Nachweisregister | ja | ja |
 | Protokollführung | ja | ja |
-| Betriebsanleitung **befolgen** (Art. 26) | ja | — |
-| Grundrechte-Folgenabschätzung (Art. 27) | in bestimmten Fällen | — |
-| **Risikomanagement (Art. 9)** | — | ja |
-| **Technische Dokumentation (Anhang IV)** | — | ja |
-| **Qualitätsmanagement (Art. 17)** | — | ja |
-| **Betriebsanleitung erstellen (Art. 13)** | — | ja |
-| **Konformitätserklärung** | — | ja |
-| **Art.-72-Bericht** | — | ja |
-| **Meldevorlage Art. 73** | — | ja |
+| Betriebsanleitung **befolgen** (Art. 26) | ja | – |
+| Grundrechte-Folgenabschätzung (Art. 27) | in bestimmten Fällen | – |
+| **Risikomanagement (Art. 9)** | – | ja |
+| **Technische Dokumentation (Anhang IV)** | – | ja |
+| **Qualitätsmanagement (Art. 17)** | – | ja |
+| **Betriebsanleitung erstellen (Art. 13)** | – | ja |
+| **Konformitätserklärung** | – | ja |
+| **Art.-72-Bericht** | – | ja |
+| **Meldevorlage Art. 73** | – | ja |
 
-Die obere Hälfte ist für beide gleich. Die sieben fett markierten Zeilen sind der Unterschied — und der Grund, warum die Rollenfrage keine Formalie ist.
+Die obere Hälfte ist für beide gleich. Die sieben fett markierten Zeilen sind der Unterschied – und der Grund, warum die Rollenfrage keine Formalie ist.
 
 ## Wie die Rolle in den Vorlagen festgehalten wird
 
@@ -41,7 +41,7 @@ Deshalb trägt der Inventareintrag außerdem die Frage:
 
 > Berührt die Ausgabe **Beschäftigung, Bildung, Kreditwürdigkeit, Strafverfolgung, Migration, Justiz, wesentliche Dienstleistungen oder kritische Infrastruktur**?
 
-Eine Tatsachenfrage, die der Fachbereich beantworten kann — und die ein Jurist nicht stellen kann, wenn er von dem System nichts weiß.
+Eine Tatsachenfrage, die der Fachbereich beantworten kann – und die ein Jurist nicht stellen kann, wenn er von dem System nichts weiß.
 
 ## Wenn beide Rollen gleichzeitig bestehen
 
@@ -54,7 +54,7 @@ Für die Vorlagenarbeit heißt das: Es gibt **zwei** Gegenstände mit getrennten
 | das zugekaufte Modell | Anbieterregistereintrag | Betreiber |
 | die eigene Funktion | Inventareintrag plus Anhang IV | Anbieter |
 
-Wer beides in einen Eintrag schreibt, kann später nicht trennen, welche Angabe vom Modellanbieter kommt und welche von ihm selbst — und genau diese Trennung wird in einer Prüfung gebraucht.
+Wer beides in einen Eintrag schreibt, kann später nicht trennen, welche Angabe vom Modellanbieter kommt und welche von ihm selbst – und genau diese Trennung wird in einer Prüfung gebraucht.
 
 Ausführlich: [AI Act für SaaS](https://github.com/SimpleAct-Compliance/simpleact-ai-act-for-saas)
 
@@ -73,7 +73,7 @@ Für die meisten Organisationen nachrangig. Relevant, sobald KI-Systeme weiterge
 | Ausnahme | Welche Vorlage trotzdem gebraucht wird |
 |---|---|
 | Militär, nationale Sicherheit | keine aus diesem Netz |
-| Forschung und Entwicklung | Inventareintrag mit Statusbegründung — die Ausnahme endet mit der Inbetriebnahme |
+| Forschung und Entwicklung | Inventareintrag mit Statusbegründung – die Ausnahme endet mit der Inbetriebnahme |
 | rein private Nutzung | keine |
 
 Die mittlere Zeile ist der praktische Punkt: Ein als Forschung geführtes Projekt braucht einen Eintrag mit begründetem Status, weil die Ausnahme in dem Moment endet, in dem Beschäftigte das System im Alltag benutzen. Ohne Eintrag fällt dieser Übergang niemandem auf.
